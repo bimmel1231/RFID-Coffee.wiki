@@ -8,7 +8,9 @@ Welcome to the RFID-Coffee wiki!
 3. Adafruit PN532 RFID
 
 ## Setup LCD
- LCD hook-up diagram: https://learn.adafruit.com/system/assets/assets/000/003/861/original/raspberry_pi_pilcdplate.png?1396802991
+* LCD hook-up diagram: https://learn.adafruit.com/system/assets/assets/000/003/861/original/raspberry_pi_pilcdplate.png?1396802991
+* Python code: https://github.com/adafruit/Adafruit_Python_CharLCD
+### Wiring
 
      5V LCD --> 5V DCPower RPI (Pin #02)
 
@@ -19,7 +21,8 @@ Welcome to the RFID-Coffee wiki!
      SCL LCD --> GPIO05 (SCL1, I2C, Pin #05)
 
 ## Setup PN532
-
+* Libnfc from: http://nfc-tools.org/index.php?title=Libnfc#Debian_.2F_Ubuntu
+### Wiring
      5V --> 5V DCPower (Pin #04)
 
      GND --> GROUND (Pin #09)
@@ -33,5 +36,4 @@ Welcome to the RFID-Coffee wiki!
      SSEL/SCL/RX-->SPI_CEO_N (Pin #24)
 
 # Used software
-1. Libnfc from: http://nfc-tools.org/index.php?title=Libnfc#Debian_.2F_Ubuntu
-2. Python 2.7
+ Python 2.7
