@@ -75,6 +75,7 @@ create file:
 paste:
     name = "Adafruit PN532"
     connstring = pn532_spi:/dev/spidev0.0:50000
+
 * Libnfc from: http://nfc-tools.org/index.php?title=Libnfc#Debian_.2F_Ubuntu
 ### Wiring
      5V --> 5V DCPower (Pin #04)
