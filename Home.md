@@ -7,6 +7,18 @@ Welcome to the RFID-Coffee wiki!
 2. Adafruit i2c 16x2 RGB LCD Pi Plate
 3. Adafruit PN532 RFID
 
+# Preparation
+     sudo apt-get update
+     sudo apt-get upgrade
+     sudo apt-get install python-smbus
+     sudo apt-get install i2c-tools
+activate i2c via
+     sudo raspi-config
+or manually...
+for details see: https://learn.adafruit.com/adafruits-raspberry-pi-lesson-4-gpio-setup/configuring-i2c 
+
+    sudo apt-get install python-dev
+    sudo apt-get install python-rpi.gpio
 ## Setup LCD
 * LCD hook-up diagram: https://learn.adafruit.com/system/assets/assets/000/003/861/original/raspberry_pi_pilcdplate.png?1396802991
 * Python code: https://github.com/adafruit/Adafruit_Python_CharLCD
