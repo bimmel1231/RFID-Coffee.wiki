@@ -55,6 +55,26 @@ Download stable libnfc via
     cd libnfc-1.7.1
     ./configure --prefix=/usr --sysconfdir=/etc --with-drivers=pn532_uart,pn532_spi,pn532_i2c
     sudo make install all 
+    
+Configuration:
+
+    sudo nano /etc/nfc/libnfc.conf
+
+change to:
+
+    allow_intrusive_scan=true
+
+create directory
+
+    sudo mkdir /etc/nfc/devices.d/
+
+create file: 
+
+    sudo nano /etc/nfc/devices.d/device.conf
+
+paste:
+    name = "Adafruit PN532"
+    connstring = pn532_spi:/dev/spidev0.0:50000
 * Libnfc from: http://nfc-tools.org/index.php?title=Libnfc#Debian_.2F_Ubuntu
 ### Wiring
      5V --> 5V DCPower (Pin #04)
