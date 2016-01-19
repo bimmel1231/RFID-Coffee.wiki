@@ -73,8 +73,18 @@ create file:
     sudo nano /etc/nfc/devices.d/device.conf
 
 paste:
+
     name = "Adafruit PN532"
     connstring = pn532_spi:/dev/spidev0.0:50000
+
+Now check if PN532 is available with:
+
+    nfc-list
+
+which should give
+
+    NFC device: pn532_spi:/dev/spidev0.0 opened
+
 
 * Libnfc from: http://nfc-tools.org/index.php?title=Libnfc#Debian_.2F_Ubuntu
 ### Wiring
