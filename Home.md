@@ -31,7 +31,13 @@ than 9 Advanced Options/A7
 
 ## Setup LCD
 * LCD hook-up diagram: https://learn.adafruit.com/system/assets/assets/000/003/861/original/raspberry_pi_pilcdplate.png?1396802991
-* Python code: https://github.com/adafruit/Adafruit_Python_CharLCD
+* Python code via:
+
+    git clone https://github.com/adafruit/Adafruit_Python_CharLCD.git
+    cd Adafruit_Python_CharLCD
+    sudo python setup.py install
+    cd examples
+    sudo python char_lcd_plate.py
 ### Wiring
 
      5V LCD --> 5V DCPower RPI (Pin #02)
