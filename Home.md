@@ -54,7 +54,7 @@ Download stable libnfc via
     tar -xvjf libnfc-1.7.1.tar.bz2
     cd libnfc-1.7.1
     ./configure --prefix=/usr --sysconfdir=/etc --with-drivers=pn532_uart,pn532_spi,pn532_i2c
-    make install all 
+    sudo make install all 
 * Libnfc from: http://nfc-tools.org/index.php?title=Libnfc#Debian_.2F_Ubuntu
 ### Wiring
      5V --> 5V DCPower (Pin #04)
