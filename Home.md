@@ -102,3 +102,5 @@ which should give
 
 # Used software
  Python 2.7
+ Pandas via
+   sudo apt-get install python-pandas
