@@ -12,15 +12,23 @@ Welcome to the RFID-Coffee wiki!
      sudo apt-get upgrade
      sudo apt-get install python-smbus
      sudo apt-get install i2c-tools
-activate i2c via
+
+## Activate i2c via
+
      sudo raspi-config 
-than:  9 Advanced Options/A6 
-activate SPI via
-     sudo raspi-config  
+
+than: 9 Advanced Options/A6 
+
+## Activate SPI via
+
+     sudo raspi-config 
+ 
 than 9 Advanced Options/A7 
+## Install Python dev tools and GPIO
 
     sudo apt-get install python-dev
     sudo apt-get install python-rpi.gpio
+
 ## Setup LCD
 * LCD hook-up diagram: https://learn.adafruit.com/system/assets/assets/000/003/861/original/raspberry_pi_pilcdplate.png?1396802991
 * Python code: https://github.com/adafruit/Adafruit_Python_CharLCD
@@ -35,6 +43,18 @@ than 9 Advanced Options/A7
      SCL LCD --> GPIO05 (SCL1, I2C, Pin #05)
 
 ## Setup PN532
+install libusb:
+
+    sudo apt-get install libusb-dev
+
+Download stable libnfc via
+
+    wget https://bintray.com/artifact/download/nfc-tools/sources/libnfc-1.7.1.tar.bz2
+    chmod a+x libnfc-1.7.1.tar.bz2
+    tar -xvjf libnfc-1.7.1.tar.bz2
+    cd libnfc-1.7.1.tar.bz2
+    ./configure --prefix=/usr --sysconfdir=/etc
+    make
 * Libnfc from: http://nfc-tools.org/index.php?title=Libnfc#Debian_.2F_Ubuntu
 ### Wiring
      5V --> 5V DCPower (Pin #04)
