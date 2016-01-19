@@ -13,9 +13,11 @@ Welcome to the RFID-Coffee wiki!
      sudo apt-get install python-smbus
      sudo apt-get install i2c-tools
 activate i2c via
-     sudo raspi-config
-or manually...
-for details see: https://learn.adafruit.com/adafruits-raspberry-pi-lesson-4-gpio-setup/configuring-i2c 
+     sudo raspi-config 
+than:  9 Advanced Options/A6 
+activate SPI via
+     sudo raspi-config  
+than 9 Advanced Options/A7 
 
     sudo apt-get install python-dev
     sudo apt-get install python-rpi.gpio
