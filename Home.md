@@ -12,6 +12,7 @@ Welcome to the RFID-Coffee wiki!
      sudo apt-get upgrade
      sudo apt-get install python-smbus
      sudo apt-get install i2c-tools
+     sudo apt-get install python-dev
 
 ## Activate i2c via
 
