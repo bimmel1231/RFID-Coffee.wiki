@@ -85,7 +85,7 @@ which should give
 
      SCK --> SPI_CLK (Pin #23)
 
-     SSEL/SCL/RX-->SPI_CEO_N (Pin #24)
+     SSEL/SCL/RX-->SPI_CE0_N (Pin #24)
 
 # Used software
  Python 2.7
