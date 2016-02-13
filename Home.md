@@ -74,7 +74,7 @@ which should give
 
     NFC device: pn532_spi:/dev/spidev0.0 opened
 
-### Wiring
+### Wiring - PN532 NFC/RFID controller breakout board - v1.6
      5V --> 5V DCPower (Pin #04)
 
      GND --> GROUND (Pin #09)
